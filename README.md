@@ -1,4 +1,4 @@
-### Ahmad Jalal Assil
+### Jalal Assil
 UK Innovator Founder (endorsed 2024) · London
 
 - Co-Founder & COO, 4Surv Ltd: AI-powered property inspection software for surveyors (UK, with a UAE branch)
